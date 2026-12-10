@@ -1,5 +1,9 @@
 # TTV
 
+## TTV 2.2
+- Icône remise au format carré (plein cadre, sans déformation) : la Fire TV la met au centre de
+  la tuile et ajoute ses propres bandes grises sur les côtés pour les applis hors Appstore.
+
 ## TTV 2.1
 - Films et Séries (télé) : catégories en colonne à gauche, comme le Direct.
 - Tuile Fire TV : l'icône de l'appli est maintenant elle-même au format large (16:9), dans tous
