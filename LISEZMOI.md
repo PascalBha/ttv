@@ -1,5 +1,10 @@
 # TTV
 
+## TTV 2.0 — tuile Fire TV en grand
+- Tuile Fire TV en grand : pour une appli installée hors Appstore, la Fire TV ignore la bannière et
+  prend l'icône de l'écran de démarrage. Cette icône est maintenant la bannière 16:9 elle-même,
+  donc le logo remplit toute la tuile.
+
 ## TTV 1.9 — tuile Fire TV pleine
 - Icône plein cadre (sans coins arrondis, fond bleu uni) : la Fire TV prend l'icône pour la tuile
   des applis installées hors Appstore et remplit les côtés avec la couleur du bord, la tuile est donc
