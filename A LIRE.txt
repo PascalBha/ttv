@@ -1,12 +1,12 @@
-TTV 1.7 - logo définitif + étoile dorée
+TTV 1.8 - correctif
 
-Sur GitHub, dépôt « ttv » : Add file > Upload files, puis glissez le CONTENU
-de ce dossier (LISEZMOI.md et le dossier app), pas le dossier lui-même.
-Les fichiers existants sont remplacés, les nouveaux sont ajoutés.
-Commit changes : la compilation démarre (onglet Actions), environ 5 minutes.
+1. Dépôt « ttv » sur GitHub : Add file > Upload files.
+2. Ouvrez ce dossier « TTV mise a jour 1.8 », sélectionnez LISEZMOI.md ET le
+   dossier app (Ctrl+A), et glissez-les. Ne glissez pas le dossier
+   « TTV mise a jour 1.8 » lui-même. Commit changes.
+3. Onglet Actions : ATTENDEZ la coche verte (environ 5 minutes) avant
+   d'installer. Si vous installez avant, Downloader récupère l'ancienne version.
+4. Downloader, même code : l'écran d'installation doit indiquer la version 1.8.
 
-Installation : Downloader, même code que d'habitude (lien TTV.apk).
-TTV s'installe par-dessus la version 1.6, vos comptes et favoris sont gardés.
-
-Fire TV : si l'ancienne tuile s'affiche encore, débranchez la clé
-quelques secondes et rebranchez-la (la Fire TV garde l'image en mémoire).
+Facultatif : sur GitHub, vous pouvez supprimer le dossier « TTV mise a jour 1.7 »
+envoyé par erreur (il ne gêne pas la compilation).

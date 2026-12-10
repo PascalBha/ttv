@@ -5,9 +5,9 @@
     <!-- Bande-annonce (YouTube) en fond, sans le son au départ -->
     <WebView android:id="@+id/trailerWeb" android:layout_width="match_parent" android:layout_height="match_parent" android:focusable="false" android:focusableInTouchMode="false" android:visibility="invisible"/>
 
-    <View android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/detail_scrim_h"/>
+    <View android:id="@+id/scrimH" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/detail_scrim_h"/>
 
-    <View android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/tile_scrim"/>
+    <View android:id="@+id/scrimV" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/tile_scrim"/>
 
     <androidx.core.widget.NestedScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
 
@@ -79,5 +79,8 @@
     </androidx.core.widget.NestedScrollView>
 
     <!-- bulle en haut à droite : bande-annonce en cours, son coupé ou activé -->
+    <!-- plein écran : rappel des touches -->
+    <TextView android:id="@+id/trailerHint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="24dp" android:background="@drawable/bubble_small" android:paddingStart="16dp" android:paddingTop="6dp" android:paddingEnd="16dp" android:paddingBottom="6dp" android:text="OK : pause / lecture  ·  Gauche / droite : 10 s  ·  Retour : revenir à la fiche" android:textColor="@color/text" android:textSize="13sp" android:visibility="gone"/>
+
     <TextView android:id="@+id/trailerBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="top|end" android:layout_margin="@dimen/screen_pad" android:background="@drawable/bubble_small" android:fontFamily="sans-serif-medium" android:paddingStart="14dp" android:paddingTop="6dp" android:paddingEnd="14dp" android:paddingBottom="6dp" android:text="Bande-annonce · son coupé" android:textColor="@color/text" android:textSize="13sp" android:visibility="gone"/>
 </FrameLayout>

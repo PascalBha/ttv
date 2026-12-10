@@ -1,5 +1,9 @@
 # TTV
 
+## TTV 1.8 — correctif
+- Écran de connexion sur la télé (format paysage) : nouveau logo (il restait l'ancien).
+- Rattrape les fichiers des versions 1.5 et 1.6 qui manquaient sur GitHub : bande-annonce en plein écran, tuile Fire TV.
+
 ## TTV 1.7 — logo définitif et étoile dorée
 - Nouveau logo : « tt » blanc + « v » italique crème, flèche-sourire, « TÉLÉVISION » dessous, sur un bleu plus clair.
 - Fire TV : grande tuile avec le logo complet ; icône carrée « ttv » + flèche.

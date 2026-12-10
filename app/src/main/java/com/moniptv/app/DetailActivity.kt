@@ -118,7 +118,8 @@ class DetailActivity : AppCompatActivity() {
         }
         btn.visibility = View.VISIBLE
         btn.focusZoom(1.05f)
-        btn.setOnClickListener { startTrailer(sound = true) }
+        // le bouton lance la bande-annonce en plein écran, avec le son
+        btn.setOnClickListener { enterTrailerFullscreen() }
         scheduleAutoTrailer()
     }
 
@@ -172,6 +173,11 @@ function onYouTubeIframeAPIReady(){player=new YT.Player('p',{videoId:'$id',
  events:{onReady:function(e){e.target.playVideo();},onError:function(e){Android.failed();},
  onStateChange:function(e){if(e.data==1)Android.playing();}}});}
 function unmute(){if(player){player.unMute();player.setVolume(100);}}
+function mute(){if(player){player.mute();}}
+function toggle(){if(!player)return;if(player.getPlayerState()==1)player.pauseVideo();else player.playVideo();}
+function seek(s){if(player){player.seekTo(Math.max(0,player.getCurrentTime()+s),true);}}
+function full(on){var p=document.getElementById('p');if(on){p.style.width='100%';p.style.height='100%';p.style.minWidth='0';p.style.minHeight='0';}
+ else{p.style.width='177.78vh';p.style.height='56.25vw';p.style.minWidth='100%';p.style.minHeight='100%';}}
 </script></body></html>"""
         web.loadDataWithBaseURL("https://ttv.app/", html, "text/html", "utf-8", null)
         trailerPlaying = true
@@ -196,6 +202,66 @@ function unmute(){if(player){player.unMute();player.setVolume(100);}}
         findViewById<View>(R.id.backdrop).animate().alpha(0.6f).setDuration(300).start()
         findViewById<View>(R.id.trailerBadge).visibility = View.GONE
         findViewById<TextView>(R.id.trailerText).text = "Bande-annonce avec le son"
+        if (trailerFull) exitTrailerFullscreen(stop = false)
+    }
+
+    // ------------------------------------------------------------------ Bande-annonce en plein écran
+
+    private var trailerFull = false
+    private val trailerViews = listOf(R.id.scroll, R.id.scrimH, R.id.scrimV, R.id.backdrop, R.id.trailerBadge)
+
+    private fun enterTrailerFullscreen() {
+        startTrailer(sound = true)
+        if (trailerFull) return
+        trailerFull = true
+        trailerViews.forEach { findViewById<View>(it).visibility = View.INVISIBLE }
+        findViewById<android.webkit.WebView>(R.id.trailerWeb).apply {
+            visibility = View.VISIBLE
+            evaluateJavascript("full(true)", null)
+        }
+        findViewById<View>(R.id.trailerHint).apply {
+            visibility = View.VISIBLE
+            postDelayed({ visibility = View.GONE }, 5_000)
+        }
+    }
+
+    /** Retour à la fiche ; la bande-annonce continue en fond sans le son (sauf [stop]). */
+    private fun exitTrailerFullscreen(stop: Boolean) {
+        if (!trailerFull) return
+        trailerFull = false
+        listOf(R.id.scroll, R.id.scrimH, R.id.scrimV).forEach { findViewById<View>(it).visibility = View.VISIBLE }
+        findViewById<View>(R.id.backdrop).visibility = View.VISIBLE
+        findViewById<View>(R.id.trailerHint).visibility = View.GONE
+        if (!stop && trailerPlaying) {
+            findViewById<android.webkit.WebView>(R.id.trailerWeb).evaluateJavascript("full(false);mute()", null)
+            setTrailerBadge(sound = false)
+        }
+        findViewById<View>(R.id.btnTrailer).requestFocus()
+    }
+
+    override fun dispatchKeyEvent(event: android.view.KeyEvent): Boolean {
+        if (trailerFull && event.action == android.view.KeyEvent.ACTION_DOWN) {
+            val web = findViewById<android.webkit.WebView>(R.id.trailerWeb)
+            when (event.keyCode) {
+                android.view.KeyEvent.KEYCODE_BACK, android.view.KeyEvent.KEYCODE_ESCAPE -> {
+                    exitTrailerFullscreen(stop = false); return true
+                }
+                android.view.KeyEvent.KEYCODE_DPAD_CENTER, android.view.KeyEvent.KEYCODE_ENTER,
+                android.view.KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE, android.view.KeyEvent.KEYCODE_SPACE -> {
+                    web.evaluateJavascript("toggle()", null); return true
+                }
+                android.view.KeyEvent.KEYCODE_DPAD_LEFT, android.view.KeyEvent.KEYCODE_MEDIA_REWIND -> {
+                    web.evaluateJavascript("seek(-10)", null); return true
+                }
+                android.view.KeyEvent.KEYCODE_DPAD_RIGHT, android.view.KeyEvent.KEYCODE_MEDIA_FAST_FORWARD -> {
+                    web.evaluateJavascript("seek(10)", null); return true
+                }
+            }
+            findViewById<View>(R.id.trailerHint).visibility = View.VISIBLE
+            return true
+        }
+        if (trailerFull && event.action == android.view.KeyEvent.ACTION_UP) return true
+        return super.dispatchKeyEvent(event)
     }
 
     override fun onResume() {
