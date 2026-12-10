@@ -1,0 +1,12 @@
+TTV 1.7 - logo définitif + étoile dorée
+
+Sur GitHub, dépôt « ttv » : Add file > Upload files, puis glissez le CONTENU
+de ce dossier (LISEZMOI.md et le dossier app), pas le dossier lui-même.
+Les fichiers existants sont remplacés, les nouveaux sont ajoutés.
+Commit changes : la compilation démarre (onglet Actions), environ 5 minutes.
+
+Installation : Downloader, même code que d'habitude (lien TTV.apk).
+TTV s'installe par-dessus la version 1.6, vos comptes et favoris sont gardés.
+
+Fire TV : si l'ancienne tuile s'affiche encore, débranchez la clé
+quelques secondes et rebranchez-la (la Fire TV garde l'image en mémoire).

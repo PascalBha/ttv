@@ -1,5 +1,19 @@
 # TTV
 
+## TTV 1.7 — logo définitif et étoile dorée
+- Nouveau logo : « tt » blanc + « v » italique crème, flèche-sourire, « TÉLÉVISION » dessous, sur un bleu plus clair.
+- Fire TV : grande tuile avec le logo complet ; icône carrée « ttv » + flèche.
+- Écran de connexion : logo complet posé sur le fond ; accueil : petit logo « ttv » en haut à gauche.
+- Accueil : étoile des Favoris en doré.
+
+## TTV 1.6 — nouveau logo
+- Logo TTV avec une flèche courbée (en sourire) partout : icône, bandeau Fire TV, logo dans l'appli.
+- Fire TV : grand bandeau bleu sur toute la tuile, TTV et la flèche en blanc (le bandeau est aussi déclaré sur l'écran de démarrage, pour que la Fire TV l'utilise).
+
+## TTV 1.5 — bande-annonce en plein écran
+- Bouton « Bande-annonce avec le son » : la bande-annonce passe en plein écran avec le son.
+- En plein écran : OK = pause / lecture, gauche / droite = 10 s, Retour = revenir à la fiche (la bande-annonce continue en fond, sans le son).
+
 ## TTV 1.4 — plusieurs comptes
 - Réglages › Compte › Ajouter un compte : un deuxième (troisième…) abonnement, Xtream ou M3U.
 - Réglages › Compte › Comptes : liste des comptes, « Utiliser ce compte » pour passer de l'un à l'autre, « Supprimer ce compte ».

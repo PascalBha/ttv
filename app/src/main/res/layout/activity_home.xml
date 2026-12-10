@@ -21,10 +21,12 @@
         android:orientation="horizontal">
 
         <ImageView
-            android:layout_width="40dp"
-            android:layout_height="40dp"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
             android:contentDescription="@string/app_name"
-            android:src="@drawable/ic_logo" />
+            android:src="@drawable/logo_ttv_small" />
 
         <include
             layout="@layout/view_wordmark"
@@ -281,8 +283,7 @@
             android:layout_height="34dp"
             android:contentDescription="@null"
             android:duplicateParentState="true"
-            android:src="@drawable/ic_star"
-            android:tint="@color/on_focus_text" />
+            android:src="@drawable/ic_star_fav" />
 
         <LinearLayout
             android:layout_width="0dp"
