@@ -1,5 +1,28 @@
 # TTV
 
+## TTV 1.4 — plusieurs comptes
+- Réglages › Compte › Ajouter un compte : un deuxième (troisième…) abonnement, Xtream ou M3U.
+- Réglages › Compte › Comptes : liste des comptes, « Utiliser ce compte » pour passer de l'un à l'autre, « Supprimer ce compte ».
+- Se déconnecter : efface tous les comptes.
+
+## TTV 1.3 — bandes-annonces
+- Fiche d'un film ou d'une série : si le serveur fournit une bande-annonce (YouTube), elle démarre en fond au bout de 2 s, sans le son (bulle « Bande-annonce · son coupé »). Bouton « Bande-annonce avec le son ».
+- Elle s'arrête et libère la mémoire dès qu'on lance la lecture ou qu'on quitte la fiche ; reprend au retour.
+- Réglages › Lecture › Bandes-annonces : Automatique (sans le son) / Seulement avec le bouton / Désactivées.
+- Bande-annonce indisponible ou bloquée par YouTube : le bouton disparaît, la fiche reste normale.
+
+## TTV 1.2
+- Direct : catégories en bulles en colonne à gauche, chaînes en petites vignettes horizontales (4 par ligne, numéro et REPLAY en bulles), aperçu vidéo et infos de la chaîne à droite.
+- Accueil : bande « Favoris » sous Direct, Films, Séries (résumé : chaînes, films, séries).
+- Favoris : Direct / Films / Séries en bulles à gauche ; Direct = vignettes + aperçu, Films et Séries = jaquettes. Maintenir OK : retirer.
+- Réglages : rubriques en bulles à gauche (Profil, Lecture, Contrôle parental, Historique, Mise à jour des listes, Heure et guide TV, Réseau, Compte), réglages de la rubrique à droite, en bulles.
+
+## TTV 1.1 — direct : écran noir / chargement sans fin
+- Chaînes en direct lues d'abord en HLS (.m3u8), plus fiable avec le lecteur Android, puis en TS si besoin (Réglages › Format des chaînes en direct pour inverser).
+- Si l'image ne démarre pas en 12 s, passage immédiat à l'autre format au lieu de recharger le même.
+- Lecture des flux TS plus tolérante (images clés mal signalées par certains fournisseurs = écran noir avant).
+- Aperçu : même ordre de formats, et abandon propre au bout de 8 s sans image (le logo reste).
+
 ## TTV 1.0 — nouvelle interface
 - Couleurs : bleu #1D3C45 et crème #FFF1E1, fond en dégradé bleu.
 - Nouveau logo TTV (icône, bandeau Fire TV).

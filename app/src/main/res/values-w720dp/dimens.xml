@@ -14,4 +14,7 @@
     <dimen name="form_side_pad">270dp</dimen>
     <dimen name="home_cards_pad">80dp</dimen>
     <dimen name="preview_w">260dp</dimen>
+    <dimen name="live_cats_w">150dp</dimen>
+    <dimen name="live_panel_w">280dp</dimen>
+    <dimen name="settings_cats_w">220dp</dimen>
 </resources>
