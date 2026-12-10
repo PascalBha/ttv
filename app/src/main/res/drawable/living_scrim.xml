@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Voile neutre posé sur les photos : garde le texte lisible -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape><solid android:color="#8C152D34" /></shape>
+    </item>
+    <item>
+        <shape><gradient android:angle="90" android:startColor="#D9152D34" android:centerColor="#33152D34" android:endColor="#80152D34" /></shape>
+    </item>
+</layer-list>

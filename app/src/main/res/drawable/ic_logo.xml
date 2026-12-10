@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo TTV : carré crème aux coins arrondis, « TTV » bleu, trait + triangle lecture -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFF1E1"
+        android:pathData="M28,0h52a28,28 0,0 1,28 28v52a28,28 0,0 1,-28 28h-52a28,28 0,0 1,-28 -28v-52a28,28 0,0 1,28 -28z" />
+    <path android:fillColor="#FF1D3C45" android:pathData="M15,30h22v7h-22z M22.5,30h7v32h-7z" />
+    <path android:fillColor="#FF1D3C45" android:pathData="M40,30h22v7h-22z M47.5,30h7v32h-7z" />
+    <path android:fillColor="#FF1D3C45" android:pathData="M64,30h7.6l6.4,22.5l6.4,-22.5h7.6l-10.2,32h-7.6z" />
+    <path android:fillColor="#FF1D3C45" android:pathData="M24,73.5h38a2.5,2.5 0,0 1,0 5h-38a2.5,2.5 0,0 1,0 -5z" />
+    <path android:fillColor="#FF1D3C45" android:pathData="M68,67L68,85L83,76z" />
+</vector>

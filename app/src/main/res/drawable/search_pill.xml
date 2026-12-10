@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Barre de recherche TTV : pilule bleu foncé, fin contour, contour crème quand on est dessus -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <shape><solid android:color="#FF152D34" /><corners android:radius="24dp" /><stroke android:width="2dp" android:color="#FFFFF1E1" /></shape>
+    </item>
+    <item>
+        <shape><solid android:color="#FF152D34" /><corners android:radius="24dp" /><stroke android:width="1dp" android:color="#FF6F8A8C" /></shape>
+    </item>
+</selector>
