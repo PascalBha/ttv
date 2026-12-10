@@ -1,12 +1,12 @@
-TTV 1.8 - correctif
+TTV 1.9 - tuile Fire TV pleine (contient aussi le correctif 1.8)
 
 1. Dépôt « ttv » sur GitHub : Add file > Upload files.
-2. Ouvrez ce dossier « TTV mise a jour 1.8 », sélectionnez LISEZMOI.md ET le
+2. Ouvrez ce dossier « TTV mise a jour 1.9 », sélectionnez LISEZMOI.md ET le
    dossier app (Ctrl+A), et glissez-les. Ne glissez pas le dossier
-   « TTV mise a jour 1.8 » lui-même. Commit changes.
+   « TTV mise a jour 1.9 » lui-même. Commit changes.
 3. Onglet Actions : ATTENDEZ la coche verte (environ 5 minutes) avant
    d'installer. Si vous installez avant, Downloader récupère l'ancienne version.
-4. Downloader, même code : l'écran d'installation doit indiquer la version 1.8.
+4. Downloader, même code : l'écran d'installation doit indiquer la version 1.9.
 
 Facultatif : sur GitHub, vous pouvez supprimer le dossier « TTV mise a jour 1.7 »
 envoyé par erreur (il ne gêne pas la compilation).

@@ -1,5 +1,10 @@
 # TTV
 
+## TTV 1.9 — tuile Fire TV pleine
+- Icône plein cadre (sans coins arrondis, fond bleu uni) : la Fire TV prend l'icône pour la tuile
+  des applis installées hors Appstore et remplit les côtés avec la couleur du bord, la tuile est donc
+  bleue sur toute la largeur.
+
 ## TTV 1.8 — correctif
 - Écran de connexion sur la télé (format paysage) : nouveau logo (il restait l'ancien).
 - Rattrape les fichiers des versions 1.5 et 1.6 qui manquaient sur GitHub : bande-annonce en plein écran, tuile Fire TV.
