@@ -1,5 +1,10 @@
 # TTV
 
+## TTV 2.1
+- Films et Séries (télé) : catégories en colonne à gauche, comme le Direct.
+- Tuile Fire TV : l'icône de l'appli est maintenant elle-même au format large (16:9), dans tous
+  les dossiers où la Fire TV va la chercher, pour qu'elle remplisse la tuile.
+
 ## TTV 2.0 — tuile Fire TV en grand
 - Tuile Fire TV en grand : pour une appli installée hors Appstore, la Fire TV ignore la bannière et
   prend l'icône de l'écran de démarrage. Cette icône est maintenant la bannière 16:9 elle-même,

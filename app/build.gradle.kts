@@ -11,8 +11,8 @@ android {
         applicationId = "com.moniptv.ttv"   // identifiant différent : TTV s'installe à côté de My TV sans la remplacer
         minSdk = 21          // Android 5.0 : couvre les Fire TV Stick et vieilles box
         targetSdk = 35
-        versionCode = 51
-        versionName = "2.0"
+        versionCode = 52
+        versionName = "2.1"
     }
 
     // Signature fixe : les nouvelles versions s'installent par-dessus l'ancienne

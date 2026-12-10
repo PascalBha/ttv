@@ -1,10 +1,10 @@
-TTV 2.0 - tuile Fire TV en grand
+TTV 2.1 - catégories à gauche dans Films et Séries + tuile Fire TV
 
 1. Dépôt « ttv » sur GitHub : Add file > Upload files.
 2. Ouvrez ce dossier, sélectionnez LISEZMOI.md ET le dossier app, et glissez-les
-   (pas le dossier « TTV mise a jour 2.0 » lui-même). Commit changes.
+   (pas le dossier « TTV mise a jour 2.1 » lui-même). Commit changes.
 3. Onglet Actions : ATTENDEZ la coche verte (environ 5 minutes).
-4. Downloader, même code : l'installation doit indiquer 2.0.
-5. Débranchez la clé Fire TV 10 secondes et rebranchez-la pour que la tuile se mette à jour.
-   Si elle reste petite : désinstallez l'appli (Paramètres > Applications) et réinstallez-la.
-   Les identifiants sont à retaper dans ce cas.
+4. Pour la tuile, il faut que la Fire TV oublie l'ancienne image :
+   Paramètres > Applications > Gérer les applications installées > l'appli > Désinstaller,
+   puis réinstallez avec Downloader (même code). L'installation doit indiquer 2.1.
+   Les identifiants sont à retaper.

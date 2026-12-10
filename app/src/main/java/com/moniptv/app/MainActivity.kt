@@ -104,10 +104,10 @@ class MainActivity : AppCompatActivity() {
         status = findViewById(R.id.status)
         rvItems = findViewById(R.id.rvItems)
 
-        // TTV : catégories en pastilles. Films / Séries : en ligne sous la recherche ;
-        // Direct et Favoris (télé) : en colonne à gauche.
+        // TTV : catégories en pastilles, en colonne à gauche sur télé (Direct, Films, Séries, Favoris) ;
+        // sur téléphone, en ligne sous la recherche.
         val wide = resources.getBoolean(R.bool.wide)
-        val catsLeft = wide && (mode == Mode.LIVE || favoritesMode)
+        val catsLeft = wide
         catAdapter = RowAdapter(showImages = false, chips = true, column = catsLeft) { pos -> selectCategory(pos) }
         findViewById<RecyclerView>(R.id.rvCategories).apply {
             if (catsLeft) {
