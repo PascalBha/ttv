@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tuile TTV : grande carte portrait, icône + titre + nombre, crème quand sélectionnée -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:background="@drawable/ttv_card_bg"
+    android:clickable="true"
+    android:elevation="6dp"
+    android:focusable="true">
+
+    <!-- gardés pour le code, invisibles dans TTV -->
+    <ImageView android:id="@+id/tileArt" android:layout_width="0dp" android:layout_height="0dp" android:contentDescription="@null" android:visibility="gone" />
+    <FrameLayout android:id="@+id/fan" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone">
+        <ImageView android:id="@+id/p1" android:layout_width="0dp" android:layout_height="0dp" android:contentDescription="@null" />
+        <ImageView android:id="@+id/p2" android:layout_width="0dp" android:layout_height="0dp" android:contentDescription="@null" />
+        <ImageView android:id="@+id/p3" android:layout_width="0dp" android:layout_height="0dp" android:contentDescription="@null" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:duplicateParentState="true"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <ImageView
+            android:id="@+id/tileIcon"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:contentDescription="@null"
+            android:duplicateParentState="true"
+            android:tint="@color/on_focus_text" />
+
+        <TextView
+            android:id="@+id/tileTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:duplicateParentState="true"
+            android:fontFamily="sans-serif-black"
+            android:textColor="@color/on_focus_text"
+            android:textSize="30sp" />
+
+        <TextView
+            android:id="@+id/tileSub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:duplicateParentState="true"
+            android:gravity="center"
+            android:maxLines="2"
+            android:textColor="@color/on_focus_text_dim"
+            android:textSize="14sp" />
+    </LinearLayout>
+</FrameLayout>

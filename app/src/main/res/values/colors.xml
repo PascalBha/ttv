@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thème TTV : bleu #1D3C45 + crème #FFF1E1 (les anciens noms sont gardés pour la compatibilité) -->
+    <color name="bg">#FF1D3C45</color>
+    <color name="surface">#FF152D34</color>
+    <color name="surface2">#FF264C57</color>
+    <color name="line">#FF3A636E</color>
+    <color name="storm">#FF3A636E</color>
+    <color name="storm_dark">#FF152D34</color>
+    <color name="storm_light">#FFC9BDAF</color>
+    <color name="bordeaux">#FFFFF1E1</color>
+    <color name="bordeaux_dark">#FFE8D8C4</color>
+    <color name="bordeaux_light">#FFFFF1E1</color>
+    <color name="gold">#FFF2C14E</color>
+    <color name="text">#FFFFF1E1</color>
+    <color name="text_dim">#FFC9BDAF</color>
+    <color name="error">#FFFF8A80</color>
+    <color name="on_accent">#FF1D3C45</color>
+    <color name="live_red">#FFE5484D</color>
+    <color name="cream">#FFFFF1E1</color>
+    <color name="ttv_blue">#FF1D3C45</color>
+</resources>
