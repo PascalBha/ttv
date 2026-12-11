@@ -1,7 +1,6 @@
-TTV 2.4 - retour au lecteur d'avant (sans VLC)
+TTV 2.5 - films plus fluides
 
-1. Dépôt « ttv » sur GitHub : Add file > Upload files.
-2. Ouvrez ce dossier, sélectionnez LISEZMOI.md ET le dossier app, glissez-les. Commit changes.
-   (Le fichier VlcPlayerActivity.kt est volontairement vide : il remplace l'ancien, rien à supprimer.)
-3. Onglet Actions : attendez la coche verte.
-4. Downloader, même code : l'installation doit indiquer 2.4.
+1. Dépôt « ttv » : Add file > Upload files.
+2. Glissez LISEZMOI.md ET le dossier app. Commit changes.
+3. Actions : attendez la coche verte.
+4. Downloader, même code : l'installation doit indiquer 2.5.
