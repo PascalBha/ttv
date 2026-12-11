@@ -1,5 +1,10 @@
 # TTV
 
+## TTV 2.8 — format de l'image
+- Fiche film / série : les boutons Lire, Bande-annonce et Favoris ne sont plus coupés quand on les sélectionne.
+- Lecteur › Options (bouton réglages en bas) › Format de l'image : Automatique, Remplir l'écran (zoom),
+  Étirer, 16:9 ou 4:3. Le choix est gardé pour les vidéos suivantes.
+
 ## TTV 2.7 — retour à la version d'avant VLC
 - Retour exact au lecteur d'avant VLC (celui de la 6.6) : mêmes fichiers, seul le numéro de version change
   pour que la mise à jour s'installe par-dessus.

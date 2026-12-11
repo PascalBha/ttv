@@ -1,6 +1,7 @@
-TTV 2.7 - version d'avant VLC
+TTV 2.8 - format de l'image + boutons non coupés
+(contient aussi le retour à la version d'avant VLC)
 
 1. Dépôt « ttv » : Add file > Upload files.
 2. Glissez LISEZMOI.md ET le dossier app. Commit changes.
 3. Actions : attendez la coche verte.
-4. Downloader, même code : l'installation doit indiquer 2.7.
+4. Downloader, même code : l'installation doit indiquer 2.8.
