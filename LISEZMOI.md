@@ -1,5 +1,12 @@
 # TTV
 
+## TTV 2.3 — VLC en secours
+- Lecteur VLC de secours intégré (libVLC) : la lecture démarre comme d'habitude ; si un problème est
+  détecté (son ou image non pris en charge — AC3, DTS, HEVC… —, format illisible, flux qui ne démarre pas),
+  l'appli bascule toute seule et tout de suite sur le lecteur VLC, à la même position.
+- Dans le lecteur VLC : OK = pause, gauche / droite = 10 s, haut / bas = chaîne (direct), Retour = quitter.
+- L'appli est plus lourde (environ 60 Mo) car le moteur VLC est dedans.
+
 ## TTV 2.2
 - Icône remise au format carré (plein cadre, sans déformation) : la Fire TV la met au centre de
   la tuile et ajoute ses propres bandes grises sur les côtés pour les applis hors Appstore.
