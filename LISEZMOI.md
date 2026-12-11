@@ -1,5 +1,9 @@
 # TTV
 
+## TTV 2.4 — retour au lecteur d'avant
+- Lecteur VLC de secours retiré (il posait problème sur la Fire TV) : retour au lecteur d'avant,
+  avec tous ses réglages (HLS puis TS automatique, reconnexion…). L'appli redevient légère.
+
 ## TTV 2.3 — VLC en secours
 - Lecteur VLC de secours intégré (libVLC) : la lecture démarre comme d'habitude ; si un problème est
   détecté (son ou image non pris en charge — AC3, DTS, HEVC… —, format illisible, flux qui ne démarre pas),

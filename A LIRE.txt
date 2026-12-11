@@ -1,6 +1,7 @@
-TTV 2.3 - lecteur VLC de secours
+TTV 2.4 - retour au lecteur d'avant (sans VLC)
 
 1. Dépôt « ttv » sur GitHub : Add file > Upload files.
 2. Ouvrez ce dossier, sélectionnez LISEZMOI.md ET le dossier app, glissez-les. Commit changes.
-3. Onglet Actions : attendez la coche verte (un peu plus long que d'habitude : VLC est téléchargé).
-4. Downloader, même code : l'installation doit indiquer 2.3.
+   (Le fichier VlcPlayerActivity.kt est volontairement vide : il remplace l'ancien, rien à supprimer.)
+3. Onglet Actions : attendez la coche verte.
+4. Downloader, même code : l'installation doit indiquer 2.4.
